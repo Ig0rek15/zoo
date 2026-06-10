@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="PetShop placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d8efe8"/>
+      <stop offset="100%" stop-color="#eef4f3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <circle cx="600" cy="360" r="140" fill="#1f7a6c" opacity="0.2"/>
+  <g fill="#1f7a6c" opacity="0.9">
+    <path d="M510 290c16 0 30 14 30 30s-14 30-30 30-30-14-30-30 14-30 30-30z"/>
+    <path d="M690 290c16 0 30 14 30 30s-14 30-30 30-30-14-30-30 14-30 30-30z"/>
+    <path d="M600 330c80 0 145 54 145 120 0 53-43 96-96 96h-98c-53 0-96-43-96-96 0-66 65-120 145-120z"/>
+  </g>
+  <text x="600" y="680" font-family="Segoe UI, Arial, sans-serif" font-size="52" text-anchor="middle" fill="#1b4c43">
+    PetShop
+  </text>
+</svg>

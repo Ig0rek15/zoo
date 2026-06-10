@@ -1,0 +1,44 @@
+:root {
+    --brand-main: #1f7a6c;
+    --brand-dark: #145247;
+    --surface: #f6f8fb;
+}
+
+body {
+    background: radial-gradient(circle at top right, #e8f7ef 0, var(--surface) 45%, #ffffff 100%);
+}
+
+.custom-navbar {
+    background: linear-gradient(90deg, var(--brand-main), var(--brand-dark));
+}
+
+.hero-block {
+    background: linear-gradient(135deg, #2d9b87, #1a5a63);
+}
+
+.product-card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 1rem;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 0.75rem 2rem rgba(0, 0, 0, 0.08) !important;
+}
+
+.product-card .card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+.quantity-input {
+    width: 84px;
+}
+
+.cart-item-image {
+    width: 72px;
+    height: 72px;
+    object-fit: cover;
+    border-radius: 0.5rem;
+}
